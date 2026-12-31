@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zento | ຮ້ານເກີບອອນລາຍ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">
+      <svg viewBox="0 0 40 24" width="40" height="24" aria-hidden="true"><path d="M4 3h32L16 16h18v5H2L24 8H4z"/></svg>
+      Zento
+    </a>
+    <div class="actions">
+      <button class="icon-btn" id="cartBtn" aria-label="ກະຕ່າສິນຄ້າ">🛒<span class="badge" id="cartCount">0</span></button>
+      <button class="icon-btn" id="menuBtn" aria-label="ເມນູ" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <nav class="menu" id="menu" hidden>
+    <a href="#featured">ສິນຄ້າແນະນຳ</a>
+    <a href="#products">ສິນຄ້າທັງໝົດ</a>
+  </nav>
+  <aside class="cart" id="cart" hidden>
+    <h3>ກະຕ່າຂອງທ່ານ</h3>
+    <ul id="cartList"></ul>
+    <p class="total">ລວມ: <strong id="cartTotal">$0.00</strong></p>
+    <button class="buy" id="clearBtn">ລ້າງກະຕ່າ</button>
+  </aside>
+  <main>
+    <section id="featured">
+      <h1 class="title">Street Sneakers</h1>
+      <div class="featured" id="featuredBox"></div>
+    </section>
+    <section id="products">
+      <h2 class="title">ສິນຄ້າຂອງເຮົາ</h2>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+:root{--bg:#0e0722;--card:#170e30;--line:#3a2470;--purple:#6d28f5;--light:#a78bfa;--text:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Poppins,"Noto Sans Lao",sans-serif;min-height:100vh}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--light);outline-offset:2px}
+
+.header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:#120a28;border-bottom:1px solid var(--line)}
+.logo{display:flex;gap:8px;align-items:center;color:var(--text);text-decoration:none;font-weight:700;font-size:1.3rem}
+.logo svg{fill:var(--purple)}
+.actions{display:flex;gap:16px}
+.icon-btn{position:relative;font-size:1.5rem}
+.badge{position:absolute;top:-6px;right:-10px;background:#ef4444;border-radius:20px;font-size:.7rem;padding:0 6px}
+
+.menu,.cart{position:fixed;top:64px;right:5%;z-index:4;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;width:min(300px,90%)}
+.menu a{display:block;color:var(--text);padding:10px;text-decoration:none}
+.cart ul{list-style:none;max-height:40vh;overflow:auto}
+.cart li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.total{margin:12px 0}
+
+main{max-width:1000px;margin:auto;padding:24px 20px 60px}
+.title{text-align:center;font-size:clamp(1.5rem,5vw,2.2rem);margin:24px 0}
+.title::after{content:"";display:block;width:80px;height:5px;border-radius:5px;background:var(--purple);margin:8px auto 0}
+.featured{max-width:330px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+
+.card{position:relative;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:8px}
+.pic{background:#e9e9ee;border-radius:12px}
+.pic svg{display:block;width:100%;height:auto}
+.new{position:absolute;top:18px;left:18px;background:var(--purple);border-radius:20px;padding:2px 14px;font-size:.8rem;font-weight:700}
+.fav{position:absolute;top:14px;right:18px;color:#111;font-size:1.7rem}
+.fav.on{color:#e11d48}
+.info{padding:12px 8px 4px}
+.info h3{font-size:1rem}
+.stars{color:var(--purple);letter-spacing:2px}
+.stars small{color:#ccc;letter-spacing:0}
+.price{font-size:1.2rem;font-weight:700}
+.buy{width:100%;margin-top:8px;background:var(--purple);border-radius:10px;padding:10px;font-weight:700}
+.buy:hover{filter:brightness(1.15)}
+
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#111;border-radius:30px;padding:10px 20px;opacity:0;pointer-events:none;transition:opacity .3s;white-space:nowrap}
+.toast.show{opacity:1}
